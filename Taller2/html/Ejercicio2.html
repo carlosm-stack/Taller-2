@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="">
+    <meta name="description" content="CSS GRID-Temáticas Backend">
+    <meta name="author" content="Carlos Calderón Mercado">
+    
+    <title>Ejercicio#2</title>
+</head>
+<body>
+    <table  width = "100%" border="1">
+        <caption> <strong>CSS GRID-Temáticas Backend</strong></caption>
+    <tr>
+        <td colspan="3"> <h1>Arquitectura y Prácticas de Backend</h1>
+         <p>Diseñar un backend sólido requiere <strong>seguridad</strong>, <em>escalabilidad</em> y buenas prácticas de mantenimiento. 
+        Este layout organiza un ejemplo de contenido técnico.</p>
+        </td>
+        
+        
+    <tr>
+        <td rowspan="2"><h1>Side Bar — Roles</h1>
+        <ul>
+                    <li><strong>Backend Developer</strong></li>
+                    <li>DevOps / Platform Engineer</li>
+                    <li>Site Reliability Engineer(SRE)</li>
+                    <li>DBA/Data Engineer</li>
+                    <li>QA Automation</li>
+                    
+                </ul>
+                <p>Nota:antes recomendábamos <del>subir credemciales al repo</del>.Ahora usamos <ins>gestores de secretos</ins> como <code>aws secrets manager</code> o <code>vault</code>.</p>
+        
+        
+        
+        </td>
+
+
+        <td colspan="2"><strong><h1>Content 1-Pipeline típico (OL)</h1></strong>
+           <Ol>
+            <li>Definir APls (REST/GraphQL9) y contratos versionados.</li>
+            <li>Modelar dominio y persistencia(<code>postgreSQL , Redis</code>).</li>
+            <li>Implementar lógica como <strong>tests</strong> unitarios e integración</li>
+            <li>contenerizar con <code>docker</code> y publicar una imagen.</li>
+            <li>Desplegar via CI/CD en <code>kubernetes</code> o serverless.</li>
+            <li>Observar:logs,métricas y trazas distribuidas.</li>
+        </Ol>
+            <p>consejo:prioriza <em>idempotencia</em> y <strong>reintentos con backoff</strong> en integraciones externas.</p>
+        </td>
+        
+    </tr>
+    <tr>
+        <td><strong><h1>Content 2-Buenas prácticas</h1></strong>
+         <ul>
+            <li><strong>Validación</strong> y sanitización de entradas.</li>
+            <li>Autenticación <em>stateless</em>(jwt/oidc) y autorización basadas en roles.</li>
+            <li>Uso de <code>migraciones</code> para cambios de esquema.</li>
+            <li>Patrones de resiliencia:circuit breaker,timeout,bulkhead.</li>
+            <li>política de errores clara:código HTTP y mensajes útiles.</li>
+        </ul>
+            <p>Migramos de una configuracion <del>hardcodeada</del> a <ins></ins>variables de entorno</ins> y <ins>archivos encriptados</ins>.</p>
+        </td>
+        <td><h3>Content 3 — Glosario (DL)</h3>
+         <p><b><strong>API Gateway</strong></b><br> Punto de entrada que aplica Autenticación,rate-limit y enrutamiento.</p>
+         <p><b><strong>ORM</strong></b><br>Capa que mapea objetos a tablas;útil pero puede requiere <em>tuning</em>.</p>
+         <p><b><strong>Idempotencia</strong></b><br> Propiedad para que repetir una operación produzca el mismo resultado.</p>
+         <p><b><strong>Observabilidad</strong></b><br> Conjunto de <strong>logs,</strong>métricas y trazas para entender el sistema de ejecución</p>
+         <p>Recomendación:documenta los endopoints con <ins>OpenAPI</ins> y genera clientes automáticamente.</p>
+            
+            </td>
+          
+       
+        
+    </tr>
+    <tr>
+        <td colspan="3">
+         <p>© 2025 Backend Demo — Cambios recientes:<u>Se habilitó mTLS,</u> se retiró <u>HTTP básico</u>.  
+                    Mantén tu <b>CI/CD</b> con pruebas y escaneos de seguridad.
+                </p>
+
+        </td>
+        
+        
+    </tr>
+
+
+
+    </table>
+
+    <a href="../index.html">Volver a la Página Principal</a>
+
+</body>
+</html>
